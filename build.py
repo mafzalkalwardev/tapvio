@@ -334,8 +334,10 @@ def vcard(p: dict, page_url: str) -> str:
 def json_ld(p: dict, cfg: dict, page_url: str, avatar_url: str, modified: str, og: str) -> str:
     same_as = [l["url"] for l in p["socials"] if l["url"].startswith("http")]
     same_as += [l["url"] for s in p["sections"] for l in s["links"] if l["url"].startswith("http")]
+    # Every validated http(s) link belongs in sameAs. The slice matches the
+    # profile limits so a long page is not truncated.
     person = {"@type": "Person", "@id": f"{page_url}#person", "name": p["name"], "url": page_url,
-              "sameAs": list(dict.fromkeys(same_as))[:60]}
+              "sameAs": list(dict.fromkeys(same_as))[: LIMITS["links"] + LIMITS["socials"]]}
     if p["bio"]:
         person["description"] = p["bio"]
     if avatar_url:

@@ -113,3 +113,10 @@ sections:
       - { title: "Clutch", url: "https://clutch.co/profile/indus-web-agency" }
       - { title: "GoodFirms", url: "https://www.goodfirms.co/company/indus-web-agency" }
       - { title: "Sortlist", url: "https://www.sortlist.com/agency/indus-web-agency" }
+
+  - title: "Research & speaking"
+    links:
+      - { title: "Google Scholar", url: "https://scholar.google.com/citations?user=uO9g45sAAAAJ" }
+      - { title: "ORCID", url: "https://orcid.org/0009-0002-1636-9120" }
+      - { title: "SciProfiles", url: "https://sciprofiles.com/profile/5840203" }
+      - { title: "Sessionize", url: "https://sessionize.com/muhammad-afzal-kalwar" }
