@@ -49,6 +49,10 @@ sections:
       - { title: "Inkcadence", url: "https://inkcadence.induswebagency.com", description: "Learn your handwriting, then write new pages in it. Runs in the browser." }
       - { title: "PakOption", url: "https://pakoption.induswebagency.com", description: "Inspection-backed car auction and classifieds marketplace for Pakistan." }
 
+  - title: "Open-source projects"
+    links:
+      - { title: "PTCL Dialer", url: "https://github.com/mafzalkalwardev/ptcl-dialer", description: "A Windows dialer that calls Pakistani numbers through the PTCL landline on the modem phone jack." }
+
   - title: "Chrome extensions"
     links:
       - { title: "GV Auto Dialer", url: "https://chromewebstore.google.com/detail/gv-auto-dialer-by-indus-w/mhmfioegohbhejocblgpacabecelbkoi" }
