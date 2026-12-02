@@ -120,3 +120,7 @@ sections:
       - { title: "ORCID", url: "https://orcid.org/0009-0002-1636-9120" }
       - { title: "SciProfiles", url: "https://sciprofiles.com/profile/5840203" }
       - { title: "Sessionize", url: "https://sessionize.com/muhammad-afzal-kalwar" }
+
+  - title: "Open-source projects"
+    links:
+      - { title: "Agent Line", url: "https://github.com/mafzalkalwardev/agent-line", description: "A local calling desk for a Pakistani ecommerce brand, with Asterisk, a browser phone, and a 10-SIM GSM gateway on the office LAN." }
