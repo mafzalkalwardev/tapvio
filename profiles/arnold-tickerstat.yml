@@ -1,0 +1,17 @@
+# Made with the https://tapvio.induswebagency.com/create/ builder
+username: arnold-tickerstat
+name: "Arnold V"
+headline: "Building TickerStat, a free stock research tool"
+bio: "I work on TickerStat, a free stock screener and company financials website."
+about: "I work on TickerStat to make public-company financial statements easier to compare. Investors can screen stocks, open a company page, and trace changes in revenue, profitability and cash flow over time. Company pages put research summaries alongside the financial figures and links to the underlying sources."
+
+style:
+  theme: tiles
+  mode: auto
+
+sections:
+  - title: "TickerStat stock research"
+    links:
+      - { title: "TickerStat", url: "https://tickerstat.com/", description: "Free stock research tools, company financials and valuation charts.", featured: true }
+      - { title: "Stock screener", url: "https://tickerstat.com/screener", description: "Find companies using financial and valuation filters." }
+      - { title: "Data sources and methodology", url: "https://tickerstat.com/about", description: "How TickerStat sources company data and prepares research summaries." }
