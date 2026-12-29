@@ -1,0 +1,24 @@
+# Made with the https://tapvio.induswebagency.com/create/ builder
+username: numberintoroman
+name: "Number Into Roman"
+headline: "Free Roman numeral converter"
+bio: "Convert numbers into Roman numerals and Roman numerals back into numbers, free and easily."
+location: "Pakistan"
+job_title: "Free Roman numeral converter"
+about: "Number Into Roman is a free Roman numeral converter for students, teachers, writers and anyone working with dates, outlines, chapters or historical references. Browse the Roman numeral chart for a clear reference to common values."
+avatar: "https://github.com/NumberintoRoman.png"
+keywords: ["Roman numerals", "Roman numeral converter", "number to Roman", "Roman numeral chart"]
+
+style:
+  theme: resume
+  mode: auto
+
+socials:
+  - { label: "GitHub", url: "https://github.com/NumberintoRoman" }
+  - { label: "Email", url: "mailto:numberintoroman@proton.me" }
+
+sections:
+  - title: "Links"
+    links:
+      - { title: "Number Into Roman", url: "https://www.numberintoroman.com/", description: "Free Roman numeral converter", featured: true }
+      - { title: "Roman numeral chart", url: "https://www.numberintoroman.com/roman-numerals-chart/", description: "Reference chart for Roman numeral values" }
